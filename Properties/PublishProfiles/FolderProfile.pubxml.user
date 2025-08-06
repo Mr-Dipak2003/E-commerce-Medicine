@@ -1,0 +1,889 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\Dipak\OneDrive\Desktop\DipakProjectPublish</_PublishTargetUrl>
+    <History>True|2024-09-28T20:26:46.2391427Z;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="about.aspx">
+      <publishTime>01/26/2024 22:23:01</publishTime>
+    </File>
+    <File Include="addmedicin.aspx">
+      <publishTime>03/06/2024 22:14:41</publishTime>
+    </File>
+    <File Include="addmin.aspx">
+      <publishTime>03/20/2024 08:13:49</publishTime>
+    </File>
+    <File Include="AddtoCart.aspx">
+      <publishTime>09/22/2024 01:22:30</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/EnvDTE.dll">
+      <publishTime>10/22/2009 19:51:18</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/MEDICAL MANAGEMNT SYSTEM.dll">
+      <publishTime>09/29/2024 01:56:42</publishTime>
+    </File>
+    <File Include="bin/MEDICAL MANAGEMNT SYSTEM.pdb">
+      <publishTime>09/29/2024 01:56:42</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>03/06/2023 04:11:40</publishTime>
+    </File>
+    <File Include="bin/Microsoft.MSXML.dll">
+      <publishTime>10/22/2009 19:51:18</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.Common.dll">
+      <publishTime>01/18/2024 03:38:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.DataVisualization.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.Design.dll">
+      <publishTime>01/18/2024 03:38:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.ProcessingObjectModel.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.WebDesign.dll">
+      <publishTime>01/18/2024 03:38:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.WebForms.dll">
+      <publishTime>01/18/2024 03:38:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.WinForms.dll">
+      <publishTime>01/18/2024 03:38:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.SqlServer.Types.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>02/15/2022 11:08:32</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>02/15/2022 11:08:32</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>02/15/2022 10:51:10</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>02/15/2022 11:08:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>02/15/2022 11:08:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>02/15/2022 10:51:14</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>02/15/2022 11:03:12</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>02/15/2022 11:06:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>02/15/2022 11:08:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>02/15/2022 11:03:04</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>02/15/2022 11:03:26</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>02/15/2022 11:04:50</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>02/15/2022 10:51:10</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>10/05/2021 06:17:54</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>10/05/2021 06:19:46</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.CurrentVersions.targets">
+      <publishTime>02/15/2022 11:03:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>02/15/2022 10:51:10</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>02/15/2022 10:51:10</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Buffers.dll">
+      <publishTime>02/19/2020 15:35:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>10/20/2020 00:07:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Memory.dll">
+      <publishTime>02/19/2020 15:35:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Numerics.Vectors.dll">
+      <publishTime>05/15/2018 18:59:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>10/20/2020 00:15:32</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Runtime.CompilerServices.Unsafe.dll">
+      <publishTime>10/20/2020 00:16:30</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>11/29/2018 21:09:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Threading.Tasks.Extensions.dll">
+      <publishTime>02/19/2020 15:35:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>02/15/2022 11:04:58</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>02/15/2022 11:04:56</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>02/15/2022 10:51:12</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>02/15/2022 11:08:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>02/15/2022 11:08:42</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/stdole.dll">
+      <publishTime>03/18/2010 23:21:56</publishTime>
+    </File>
+    <File Include="bin/x64/SqlServerSpatial160.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/x86/SqlServerSpatial160.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>01/18/2024 03:38:54</publishTime>
+    </File>
+    <File Include="bin/zh-Hans/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="bin/zh-Hant/Microsoft.SqlServer.Types.resources.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="BlockUser.aspx">
+      <publishTime>03/20/2024 08:12:37</publishTime>
+    </File>
+    <File Include="chackout.aspx">
+      <publishTime>02/11/2024 20:12:44</publishTime>
+    </File>
+    <File Include="css/adfooter.css">
+      <publishTime>01/27/2024 15:11:05</publishTime>
+    </File>
+    <File Include="css/bootstrap.min.css">
+      <publishTime>01/27/2024 00:17:31</publishTime>
+    </File>
+    <File Include="css/style.css">
+      <publishTime>01/30/2024 21:59:13</publishTime>
+    </File>
+    <File Include="css/StyleSheet1.css">
+      <publishTime>03/06/2024 22:14:04</publishTime>
+    </File>
+    <File Include="css/StyleSheetAdmin.css">
+      <publishTime>03/08/2024 21:28:11</publishTime>
+    </File>
+    <File Include="css/uhome.css">
+      <publishTime>01/30/2024 22:43:12</publishTime>
+    </File>
+    <File Include="customerli.aspx">
+      <publishTime>03/20/2024 08:17:47</publishTime>
+    </File>
+    <File Include="deletemedicine.aspx">
+      <publishTime>03/20/2024 08:13:49</publishTime>
+    </File>
+    <File Include="FargotPass.aspx">
+      <publishTime>03/20/2024 07:50:44</publishTime>
+    </File>
+    <File Include="images/adminback.jpg">
+      <publishTime>01/26/2024 22:45:24</publishTime>
+    </File>
+    <File Include="images/background1.jpg">
+      <publishTime>01/18/2024 13:46:10</publishTime>
+    </File>
+    <File Include="images/banner.jpg">
+      <publishTime>01/26/2024 01:16:33</publishTime>
+    </File>
+    <File Include="images/connectlogo.png">
+      <publishTime>01/26/2024 22:01:52</publishTime>
+    </File>
+    <File Include="images/eyelogo.png">
+      <publishTime>01/26/2024 21:55:50</publishTime>
+    </File>
+    <File Include="images/handlogo.jpg">
+      <publishTime>01/26/2024 22:01:52</publishTime>
+    </File>
+    <File Include="images/logOut.jpg">
+      <publishTime>01/26/2024 14:11:26</publishTime>
+    </File>
+    <File Include="images/searchicon.png">
+      <publishTime>01/18/2024 16:26:37</publishTime>
+    </File>
+    <File Include="img/1homeopathy.png">
+      <publishTime>01/30/2024 13:22:37</publishTime>
+    </File>
+    <File Include="img/2ayurvedic.png">
+      <publishTime>01/30/2024 13:22:37</publishTime>
+    </File>
+    <File Include="img/3vitamins_and_supplements_3.jpg">
+      <publishTime>01/30/2024 13:22:37</publishTime>
+    </File>
+    <File Include="img/4sexual_health_supplements.png">
+      <publishTime>01/30/2024 13:22:37</publishTime>
+    </File>
+    <File Include="img/5diabetes_care_ayurveda.png">
+      <publishTime>01/30/2024 13:22:37</publishTime>
+    </File>
+    <File Include="img/about-img.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/author1.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/author2.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/author3.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/avatar.jpg">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="img/bag.png">
+      <publishTime>01/21/2024 00:50:04</publishTime>
+    </File>
+    <File Include="img/blockqoute-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/blog-sidebar1.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/blog-sidebar2.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/blog-sidebar3.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/blog1.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/blog2.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/blog3.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/bone_and_joint_pain.png">
+      <publishTime>01/30/2024 22:32:15</publishTime>
+    </File>
+    <File Include="img/bread-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/call-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/cartBanner.jpeg">
+      <publishTime>01/23/2024 23:36:55</publishTime>
+    </File>
+    <File Include="img/carticom.jpeg">
+      <publishTime>01/31/2024 00:59:23</publishTime>
+    </File>
+    <File Include="img/client-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/client1.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/client2.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/client3.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/client4.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/client5.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/cold_and_fever.png">
+      <publishTime>01/30/2024 22:32:15</publishTime>
+    </File>
+    <File Include="img/contact-img.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/diabetes_support.png">
+      <publishTime>01/30/2024 22:32:15</publishTime>
+    </File>
+    <File Include="img/favicon.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/fun-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/hero-img.jpg">
+      <publishTime>01/26/2024 23:58:39</publishTime>
+    </File>
+    <File Include="img/logo.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/map-marker.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/mission-img.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/namaskar.png">
+      <publishTime>02/11/2024 16:09:12</publishTime>
+    </File>
+    <File Include="img/payment.png">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="img/pf1.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/pf2.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/pf3.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/pf4.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/section-img.png">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/signup-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/slider.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/slider2.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/slider3.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/testi-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/video-bg.jpg">
+      <publishTime>01/27/2024 00:09:51</publishTime>
+    </File>
+    <File Include="img/weight_care.png">
+      <publishTime>01/30/2024 22:32:15</publishTime>
+    </File>
+    <File Include="img/womens_care.png">
+      <publishTime>01/30/2024 22:32:15</publishTime>
+    </File>
+    <File Include="LOGIN.aspx">
+      <publishTime>05/16/2024 09:11:43</publishTime>
+    </File>
+    <File Include="placeorder.aspx">
+      <publishTime>02/11/2024 16:10:07</publishTime>
+    </File>
+    <File Include="productos.aspx">
+      <publishTime>03/20/2024 08:17:47</publishTime>
+    </File>
+    <File Include="REGESTRATION.aspx">
+      <publishTime>03/20/2024 07:35:49</publishTime>
+    </File>
+    <File Include="reports/AllSell.aspx">
+      <publishTime>03/07/2024 02:31:01</publishTime>
+    </File>
+    <File Include="reports/medicinReport.aspx">
+      <publishTime>03/10/2024 10:00:58</publishTime>
+    </File>
+    <File Include="reports/registration.aspx">
+      <publishTime>03/11/2024 13:05:24</publishTime>
+    </File>
+    <File Include="scss/bootstrap.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/bootstrap-grid.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/bootstrap-reboot.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/bootstrap-utilities.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/bootstrap.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_floating-labels.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_form-check.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_form-control.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_form-range.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_form-select.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_form-text.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_input-group.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_labels.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/forms/_validation.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/helpers/_clearfix.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/helpers/_colored-links.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/helpers/_position.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/helpers/_ratio.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/helpers/_stretched-link.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/helpers/_text-truncation.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/helpers/_visually-hidden.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_alert.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_border-radius.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_box-shadow.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_breakpoints.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_buttons.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_caret.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_clearfix.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_color-scheme.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_container.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_deprecate.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_forms.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_gradients.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_grid.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_image.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_list-group.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_lists.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_pagination.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_reset-text.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_resize.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_table-variants.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_text-truncate.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_transition.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_utilities.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/mixins/_visually-hidden.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/utilities/_api.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/vendor/_rfs.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_accordion.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_alert.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_badge.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_breadcrumb.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_button-group.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_buttons.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_card.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_carousel.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_close.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_containers.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_dropdown.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_forms.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_functions.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_grid.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_helpers.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_images.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_list-group.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_mixins.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_modal.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_nav.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_navbar.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_offcanvas.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_pagination.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_popover.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_progress.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_reboot.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_root.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_spinners.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_tables.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_toasts.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_tooltip.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_transitions.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_type.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_utilities.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="scss/bootstrap/scss/_variables.scss">
+      <publishTime>01/20/2024 23:23:50</publishTime>
+    </File>
+    <File Include="shoping.aspx">
+      <publishTime>03/19/2024 07:24:13</publishTime>
+    </File>
+    <File Include="Style.css">
+      <publishTime>02/09/2024 11:37:16</publishTime>
+    </File>
+    <File Include="uAbout.aspx">
+      <publishTime>01/26/2024 22:35:15</publishTime>
+    </File>
+    <File Include="uContact.aspx">
+      <publishTime>02/06/2024 10:20:04</publishTime>
+    </File>
+    <File Include="uHome.Master">
+      <publishTime>02/28/2024 13:28:46</publishTime>
+    </File>
+    <File Include="updatemedi.aspx">
+      <publishTime>03/20/2024 08:13:19</publishTime>
+    </File>
+    <File Include="UserHome.aspx">
+      <publishTime>01/31/2024 22:13:39</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>09/29/2024 01:56:43</publishTime>
+    </File>
+    <File Include="x64/SqlServerSpatial160.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+    <File Include="x86/SqlServerSpatial160.dll">
+      <publishTime>10/08/2022 18:28:44</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

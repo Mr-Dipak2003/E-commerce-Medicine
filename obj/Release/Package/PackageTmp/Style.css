@@ -1,0 +1,133 @@
+﻿body {
+    margin: 0px;
+    padding: 0px;
+    background-image: url('images/background1.jpg');
+    background-size: cover;
+    font-family: sans-serif;
+}
+
+.lbox {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 350px;
+    height: 500px;
+    padding: 40px 40px;
+    box-sizing: border-box;
+    background: rgba(0,0,0,0.5);
+}
+
+.user {
+    width: 100ox;
+    height: 100px;
+    overflow: hidden;
+    top: calc(-100px/2);
+    left: calc(50% - 50px);
+    position: absolute;
+}
+
+h4 {
+    padding: 0px;
+    margin: 20px;
+    text-align: center;
+    color: rgb(255, 218, 15);
+   
+}
+
+.lblemail, .lblpass {
+    font-weight: bold;
+    color: #fff;
+}
+
+.txtpass, .txtemail, .btnsubmit {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.txtpass, .txtemail {
+    border: none;
+    border-bottom: solid 3px #fff;
+    outline: none;
+    height: 40px;
+    color: #fff;
+    font-size: 16px;
+    background-color: transparent;
+}
+
+
+
+.btnsubmit {
+    outline: none;
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    cursor: pointer;
+    background-color: rgb(255, 9, 9);
+
+    height: 40px;
+    border-radius: 20px;
+    transition: 1s ease-in-out;
+}
+
+.btnsubmit:hover {
+        background-color: rgba(255,217,9);
+    }
+
+.btnforget {
+    font-size: 16px;
+    text-decoration: none;
+    color: #fff;
+ 
+}
+
+.btnforget:hover
+{
+     text-decoration: underline;
+     color: blue;
+}
+
+.txtstate {
+    border: none;
+    border-bottom: solid 3px #fff;
+    outline: none;
+    height: 40px;
+    color: rgb(255, 218, 15);
+    font-size: 15px;
+    width: 100%;
+    margin-bottom: 20px;
+    background-color: transparent;
+    font-weight: bold;
+}
+div{
+    background-color:aliceblue;
+}
+.contaner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 700px;
+    height: 530px;
+    padding: 40px 40px;
+    box-sizing: border-box;
+    background: rgba(0,0,0,0.5);
+    color: rgb(255, 218, 15);
+   
+}
+.regsubmit {
+    outline: none;
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    cursor: pointer;
+    background-color: rgb(255, 9, 9);
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    
+}
+.regsubmit:active {
+     background-color: rgb(1, 255, 14);
+     transition: 0,7s ease-in-out;
+}

@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|d:\\asp..projects\\medical managemnt system\\uhome.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:uhome.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\reports\\medicinreport.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:reports\\medicinreport.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\updatemedi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:updatemedi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\reports\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:reports\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\fargotpass.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:fargotpass.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\deletemedicine.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:deletemedicine.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\regestration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:regestration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\regestration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:regestration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\shoping.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:shoping.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9578EFCE-92C3-42A7-A1A0-F63F24D6921A}|MEDICAL MANAGEMNT SYSTEM.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 259,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "uHome.Master",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\uHome.Master",
+              "RelativeDocumentMoniker": "uHome.Master",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\uHome.Master",
+              "RelativeToolTip": "uHome.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-16T06:51:18.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "medicinReport.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\reports\\medicinReport.aspx.cs",
+              "RelativeDocumentMoniker": "reports\\medicinReport.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\reports\\medicinReport.aspx.cs",
+              "RelativeToolTip": "reports\\medicinReport.aspx.cs",
+              "ViewState": "AgIAAAkAAADAzMzMzMwYwA4AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T05:55:04.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FargotPass.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\FargotPass.aspx.cs",
+              "RelativeDocumentMoniker": "FargotPass.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\FargotPass.aspx.cs",
+              "RelativeToolTip": "FargotPass.aspx.cs",
+              "ViewState": "AgIAAAcAAAAgMzMzMzMjwA4AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T05:54:52.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "deletemedicine.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\deletemedicine.aspx.cs",
+              "RelativeDocumentMoniker": "deletemedicine.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\deletemedicine.aspx.cs",
+              "RelativeToolTip": "deletemedicine.aspx.cs",
+              "ViewState": "AgIAAAgAAAAwMzMzMzMjwA8AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T05:54:43.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LOGIN.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\LOGIN.aspx.cs",
+              "RelativeDocumentMoniker": "LOGIN.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\LOGIN.aspx.cs",
+              "RelativeToolTip": "LOGIN.aspx.cs",
+              "ViewState": "AgIAABIAAACgY2ZmZmYSwBkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T03:44:52.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "registration.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\reports\\registration.aspx.cs",
+              "RelativeDocumentMoniker": "reports\\registration.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\reports\\registration.aspx.cs",
+              "RelativeToolTip": "reports\\registration.aspx.cs",
+              "ViewState": "AgIAAAYAAADAzMzMzAwkwA0AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T05:55:31.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "shoping.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\shoping.aspx.cs",
+              "RelativeDocumentMoniker": "shoping.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\shoping.aspx.cs",
+              "RelativeToolTip": "shoping.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T05:32:23.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "updatemedi.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\updatemedi.aspx.cs",
+              "RelativeDocumentMoniker": "updatemedi.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\updatemedi.aspx.cs",
+              "RelativeToolTip": "updatemedi.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA0AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T05:55:40.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "REGESTRATION.aspx.cs",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\REGESTRATION.aspx.cs",
+              "RelativeDocumentMoniker": "REGESTRATION.aspx.cs",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\REGESTRATION.aspx.cs",
+              "RelativeToolTip": "REGESTRATION.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T03:32:10.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "REGESTRATION.aspx",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\REGESTRATION.aspx",
+              "RelativeDocumentMoniker": "REGESTRATION.aspx",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\REGESTRATION.aspx",
+              "RelativeToolTip": "REGESTRATION.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-15T03:31:42.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LOGIN.aspx",
+              "DocumentMoniker": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\LOGIN.aspx",
+              "RelativeDocumentMoniker": "LOGIN.aspx",
+              "ToolTip": "D:\\ASP..projects\\MEDICAL MANAGEMNT SYSTEM\\LOGIN.aspx",
+              "RelativeToolTip": "LOGIN.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-10T03:37:56.264Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 245,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

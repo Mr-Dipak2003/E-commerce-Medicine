@@ -1,0 +1,144 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="uHome.master.cs" Inherits="MEDICAL_MANAGEMNT_SYSTEM.uHome" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+
+    <form id="form1" runat="server">
+        <div>
+ <!--this is a header part -->
+            <div>
+
+
+        <!-- Navbar start -->
+        <div class="container-fluid fixed-top">
+            <div class="container topbar bg-primary d-none d-lg-block">
+                <div class="d-flex justify-content-between">
+                    <div class="top-info ps-2">
+                        <small class="me-3"><i class="fas fa-map-marker-alt me-2 text-secondary"></i> <a href="#" class="text-white">Maharastra, kolhapur</a></small>
+                        <small class="me-3"><i class="fas fa-envelope me-2 text-secondary"></i><a href="#" class="text-white"> <asp:Label ID="Label1" runat="server" ></asp:Label></a></small>
+                    </div>
+                    <div class="top-link pe-2">
+                        <a href="#" class="text-white"><small class="text-white mx-2">Privacy Policy</small>/</a>
+                        <a href="#" class="text-white"><small class="text-white mx-2">Terms of Use</small>/</a>
+                        <a href="#" class="text-white"><small class="text-white ms-2">Sales and Refunds</small></a>
+                    </div>
+                </div>
+            </div>
+            <div class="container px-0">
+                <nav class="navbar navbar-light bg-white navbar-expand-xl">
+                    <a href="UserHome.aspx" class="navbar-brand"><h1 class="text-primary display-6"><img src="img/bag.png" height="30px" /> Buy Medicine</h1></a>
+                    
+                    <!--<button class="navbar-toggler py-2 px-3" type="button"  data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                        <img src="images/searchicon.png" alt="Search" />
+                        <span class="fa fa-bars text-primary"></span>
+                    </button>-->
+                    
+                    <div class="collapse navbar-collapse bg-white" id="navbarCollapse">
+                        <div class="navbar-nav mx-auto">
+                            <a href="UserHome.aspx" class="nav-item nav-link active">Home</a>
+                            <a href="shoping.aspx" class="nav-item nav-link">Shop</a>
+                            <a href="uContact.aspx" class="nav-item nav-link">Contact</a>
+                            <a href="uAbout.aspx" class="nav-item nav-link">About</a>
+                            <a href="AddtoCart.aspx" class="nav-item nav-link">Cart</a>
+                            <a href="chackout.aspx" class="nav-item nav-link">Chackout</a>
+                            <a href="LOGIN.aspx" class="nav-item nav-link"><span style="color:red; ">Log Out  <img height="20px" src="images/logOut.jpg" /></span></a>
+                            
+                        </div>
+                        <div class="d-flex m-3 me-0">
+                           
+                            <button class="btn-search btn border border-secondary btn-md-square rounded-circle bg-white me-4" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fas fa-search text-primary"></i><img src="images/searchicon.png" alt="Search" height="20px"/></button>
+                            <button class="btn-search btn border border-secondary btn-md-square rounded-circle bg-white me-4" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fas fa-search text-primary"></i><img src="img/avatar.jpg"  height="20px"/></button>
+                            
+                                
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!-- Navbar End -->
+
+            </div>
+
+<!--this is a body part -->
+            <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            </div>
+
+<!--this is a fhooter part -->
+            <div>
+                <div class="container-fluid bg-dark text-white-50 footer pt-5 mt-5">
+            <div class="container py-5">
+               
+                <div class="row g-5">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-item">
+                            <h4 class="text-light mb-3" style="text-decoration:underline;">About Us</h4>
+                            <p class="mb-4">
+                                You can order any medicine from us and we will try our best to deliver it to you within 2 hours
+                                Help us in this.</p>
+                            <a href="" class="btn border-secondary py-2 px-4 rounded-pill text-primary">Read More</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex flex-column text-start footer-item">
+                            <h4 class="text-light mb-3">Quick Links</h4>
+                            <a class="btn-link" href="UserHome.aspx">Home </a>
+                            <a class="btn-link" href="uAbout.aspx">About </a>
+                            <a class="btn-link" href="uContact.aspx">Contact </a>
+                            <a class="btn-link" href="cart.aspx">Cart</a>
+                            <a class="btn-link" href="chackout.aspx">Chackout</a>
+                            <a class="btn-link" href="shoping.aspx">Shop</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-item">
+                            <h4 class="text-light mb-3">Contact</h4>
+                            <p>Address:Kolhapur,Karvir</p>
+                            <p>Email: dipakshelake@gmail.com</p>
+                            <p>Phone: +9176 6673 xxxx</p>
+                           
+                        </div>
+                    </div>
+                     <div class="col-lg-3 col-md-6">
+                        <div class="footer-item">
+                            <h4 class="text-light mb-3">Payment Accepted</h4>
+                            <img src="img/payment.png" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+        <!-- Copyright Start -->
+        <div class="container-fluid copyright bg-dark py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                   
+                    </div>
+                    <div class="col-md-6 my-auto text-center text-md-end text-white">
+                        <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
+                        <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
+                        <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+                        Designed By <a class="border-bottom" href="">Dipak B. Shelake</a> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright End -->
+
+            </div>
+        </div>
+    </form>
+</body>
+</html>

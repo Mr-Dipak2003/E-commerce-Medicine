@@ -1,0 +1,9 @@
+﻿body {
+}
+.uhom {
+    transition: 0.4s;
+}
+.uhom:hover {
+    transform:scale(1.2);
+    
+}
